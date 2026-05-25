@@ -1,0 +1,18 @@
+{
+  "name": "ScheduleMe",
+  "short_name": "ScheduleMe",
+  "description": "Weekly routine planning for fixed commitments and flexible activities.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
