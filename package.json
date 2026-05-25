@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "format": "prettier --check .",
     "format:write": "prettier --write .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "rm -rf .next/dev/types && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "smoke": "playwright test"
